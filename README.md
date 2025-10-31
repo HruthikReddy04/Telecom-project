@@ -34,11 +34,7 @@
 
 ---
 
-## 🌐 LinkedIn Showcase
-As required by **Future Interns**:  
-- 🔗 [Task 1 – Sales Forecasting Dashboard](https://www.linkedin.com/posts/karan-sharma-167957271_machinelearning-salesforecasting-futureinterns-activity-7366778095883735041-000D?utm_source=share&utm_medium=member_android&rcm=ACoAAEKGwR8BIBk_c0ns2pVgMhnvi4Yq9GXsCcY)  
-- 🔗 [Task 2 – Customer Churn Prediction](https://www.linkedin.com/posts/karan-sharma-167957271_machinelearning-datascience-customerchurn-activity-7368018741508411395-fSBG?utm_source=share&utm_medium=member_android&rcm=ACoAAEKGwR8BIBk_c0ns2pVgMhnvi4Yq9GXsCcY)  
-- 🔗 [Task 3 – AI Chatbot for Customer Support](ADD_TASK3_LINK) *(in progress)*  
+
 
 ________
 Project structure 📁
@@ -230,59 +226,5 @@ All result images and visual outputs for this project are available inside the s
 - *Streamlit Dashboard:*  
   Interactive dashboard screenshots live in screenshots/streamlit_dashboard/
 
-> Please open the respective folders directly to view the results and analytical outputs.
-
-📚 Documentation
-
-/notebooks/documentation.ipynb – technical walkthrough
-
-/notebooks/experimentation.ipynb – EDA & experiments
-
-/reports/final_report.md – business insights
-
-/docs – API Swagger docs (if enabled)
 
 
-
----
-
-✅ Internship Submission Checklist
-
-[x] Public GitHub repo (FUTURE_ML_02)
-
-[x] README with dataset + LinkedIn links
-
-[x] At least 2 completed tasks → Certificate
-
-[x] 3 tasks + posts → LOR + $100 goodies
-
-[x] Screenshots uploaded
-
-[x] Tests included (pytest)
-
-[x] LinkedIn task posts published
-
-
-
----
-
-📄 License
-
-MIT License — free to use and adapt.
-
-
----
-
-📞 Contact
-
-👨‍💻 Karan Sharma
-📧 karanku1882@gmail.com
-🔗 LinkedIn
-🐙 GitHub
-
-
----
-
-⭐ If you find this repo useful, don’t forget to star it!
-
----
