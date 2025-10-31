@@ -1,1 +1,1 @@
-# Empty file to make churn_predictor a Python package
+# Empty file to make api a Python package
